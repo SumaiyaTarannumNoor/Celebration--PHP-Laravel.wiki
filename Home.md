@@ -8,8 +8,8 @@ This is an event management website that has additional features for e-commerce 
 4. open the whole folder in a suitable IDE such as VS Code.
 5. write "PHP artisan serve" in the console panel.
 6. Open PHP my admin.
-7. Create a new database and name it as "patience 5".
-8. import the dataset.
+7. Create a new database and name it "patience 5".
+8. import the database.
 9. Go back to VS Code.
 10. Click on the link.
 It should run the website.
