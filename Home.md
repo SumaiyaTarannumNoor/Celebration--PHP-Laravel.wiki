@@ -1,6 +1,8 @@
 Welcome to the Celebration wiki!
 
 This is an event management website that has additional features for e-commerce services.
+This project was supervised by Dr. Shazzad Hosain, Associate Professor, North South University, Dhaka, Bangladesh.
+
 **To run the project:**
 1. Download the zip file.
 2. unzip 
